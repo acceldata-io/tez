@@ -40,9 +40,9 @@
   </organization>
 
   <properties>
-        <jackson.databind.version.tez>2.21.4</jackson.databind.version.tez>
-        <jackson.core.version.tez>2.21.4</jackson.core.version.tez>
-        <jackson.version>2.21.4</jackson.version>
+        <jackson.databind.version.tez>2.21.8</jackson.databind.version.tez>
+        <jackson.core.version.tez>2.21.8</jackson.core.version.tez>
+        <jackson.version>2.21.8</jackson.version>
     <!-- Build Properties -->
     <maven.compiler.source>1.8</maven.compiler.source>
     <maven.compiler.target>1.8</maven.compiler.target>
@@ -172,6 +172,13 @@
 
   <dependencyManagement>
     <dependencies>
+      <dependency>
+        <groupId>com.fasterxml.jackson</groupId>
+        <artifactId>jackson-bom</artifactId>
+        <version>${jackson.version}</version>
+        <type>pom</type>
+        <scope>import</scope>
+      </dependency>
       <dependency>
         <groupId>org.apache.tez</groupId>
         <artifactId>hadoop-shim</artifactId>
